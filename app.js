@@ -213,7 +213,9 @@ async function loadProjects() {
         map.setView([initialProject.latitude, initialProject.longitude], 14);
       }
     });
-    window.addEventListener('resize', () => map.invalidateSize());
+    const mapResizeObserver = new ResizeObserver(() => map.invalidateSize({ pan: false }));
+    mapResizeObserver.observe(document.querySelector('.map-panel'));
+    window.addEventListener('resize', () => map.invalidateSize({ pan: false }));
   } catch (error) {
     els.status.textContent = 'تعذر تحميل قاعدة بيانات المشاريع.';
     els.selected.innerHTML = '<p class="selection-placeholder">شغّل الموقع من خادم محلي وفق تعليمات README.</p>';
