@@ -182,3 +182,20 @@ button { cursor: pointer; }
 .directions-button:hover, .directions-link:hover, .list-directions-link:hover { text-decoration: underline; }
 .directions-link { display: inline-block; margin-top: 10px; }
 .list-directions-link { display: inline-block; margin: 0 0 10px 12px; }
+
+
+/* Show verified project location on the map */
+.location-actions, .list-location-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+.show-map-button, .list-show-map {
+  border: 1px solid #285eb9;
+  background: #fff;
+  color: #285eb9;
+  padding: 7px 10px;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.show-map-button:hover, .list-show-map:hover { background: #eef3fc; }
+.location-actions .directions-button { margin-top: 0; }
+.list-location-actions { margin: 0 0 12px 10px; }
+.list-location-actions .list-directions-link { margin: 0; }
