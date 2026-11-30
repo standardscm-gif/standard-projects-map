@@ -9,9 +9,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة العبور",
-    "latitude": 30.230408,
-    "longitude": 31.469958,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 2,
@@ -23,9 +26,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.241908,
-    "longitude": 31.6057,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 3,
@@ -37,9 +43,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة بدر",
-    "latitude": 30.137583,
-    "longitude": 31.726325,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 4,
@@ -51,9 +60,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة بدر",
-    "latitude": 30.1388,
-    "longitude": 31.730833,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 5,
@@ -65,9 +77,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة العبور",
-    "latitude": 30.225533,
-    "longitude": 31.464592,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 6,
@@ -79,9 +94,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "العاشر من رمضان",
-    "latitude": 30.302667,
-    "longitude": 31.746417,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 7,
@@ -93,9 +111,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.23635,
-    "longitude": 31.607583,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 8,
@@ -107,9 +128,12 @@
     "classification": "صحي",
     "notes": null,
     "place": "دمياط",
-    "latitude": 31.413483,
-    "longitude": 31.81605,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 9,
@@ -121,9 +145,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة 6 أكتوبر",
-    "latitude": 29.989883,
-    "longitude": 30.951175,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 10,
@@ -135,9 +162,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "العاصمة الإدارية الجديدة",
-    "latitude": 30.01495,
-    "longitude": 31.766642,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 11,
@@ -149,9 +179,12 @@
     "classification": "تجاري",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.242925,
-    "longitude": 31.604167,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 12,
@@ -163,9 +196,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.235633,
-    "longitude": 31.6077,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 13,
@@ -177,9 +213,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.241058,
-    "longitude": 31.604108,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 14,
@@ -191,9 +230,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة السلام",
-    "latitude": 30.144692,
-    "longitude": 31.38685,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 15,
@@ -205,9 +247,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.236425,
-    "longitude": 31.604867,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 16,
@@ -219,9 +264,12 @@
     "classification": "صحي",
     "notes": null,
     "place": "سوهاج",
-    "latitude": 26.558892,
-    "longitude": 31.698592,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 17,
@@ -233,9 +281,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.238692,
-    "longitude": 31.611408,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 18,
@@ -247,9 +298,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.235075,
-    "longitude": 31.610492,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 19,
@@ -261,9 +315,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.243117,
-    "longitude": 31.608425,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 20,
@@ -275,9 +332,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "العاصمة الإدارية الجديدة",
-    "latitude": 30.01235,
-    "longitude": 31.7661,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 21,
@@ -289,9 +349,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "مدينتي",
-    "latitude": 30.117442,
-    "longitude": 31.632008,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 22,
@@ -303,9 +366,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مصر الجديدة — المحكمة",
-    "latitude": 30.088033,
-    "longitude": 31.32195,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 23,
@@ -317,9 +383,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.047767,
-    "longitude": 31.2371,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 24,
@@ -331,9 +400,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الجديدة — التجمع",
-    "latitude": 30.018558,
-    "longitude": 31.463517,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 25,
@@ -345,9 +417,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة العبور",
-    "latitude": 30.229625,
-    "longitude": 31.4712,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 26,
@@ -359,9 +434,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة السلام",
-    "latitude": 30.142958,
-    "longitude": 31.386508,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 27,
@@ -373,9 +451,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "أبو رواش",
-    "latitude": 30.089258,
-    "longitude": 30.922267,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 28,
@@ -387,9 +468,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.241383,
-    "longitude": 31.605583,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 29,
@@ -401,9 +485,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046958,
-    "longitude": 31.23265,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 30,
@@ -415,9 +502,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "عزبة النخل",
-    "latitude": 30.148183,
-    "longitude": 31.329683,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 31,
@@ -429,9 +519,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.044167,
-    "longitude": 31.236667,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 32,
@@ -443,9 +536,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040492,
-    "longitude": 31.238925,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 33,
@@ -457,9 +553,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.047317,
-    "longitude": 31.23225,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 34,
@@ -471,9 +570,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.043442,
-    "longitude": 31.23545,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 35,
@@ -485,9 +587,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مصر الجديدة — هليوبوليس",
-    "latitude": 30.086017,
-    "longitude": 31.32525,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 36,
@@ -499,9 +604,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.242725,
-    "longitude": 31.605075,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 37,
@@ -513,9 +621,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046008,
-    "longitude": 31.2347,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 38,
@@ -527,9 +638,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.041917,
-    "longitude": 31.231867,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 39,
@@ -541,9 +655,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.242208,
-    "longitude": 31.604067,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 40,
@@ -555,9 +672,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينتي",
-    "latitude": 30.118875,
-    "longitude": 31.635183,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 41,
@@ -569,9 +689,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "مدينة العبور",
-    "latitude": 30.228425,
-    "longitude": 31.4655,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 42,
@@ -583,9 +706,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة الرحاب",
-    "latitude": 30.065725,
-    "longitude": 31.492058,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 43,
@@ -597,9 +723,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "مصر الجديدة — هليوبوليس",
-    "latitude": 30.084533,
-    "longitude": 31.319942,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 44,
@@ -611,9 +740,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الجديدة — النرجس",
-    "latitude": 30.002608,
-    "longitude": 31.470075,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 45,
@@ -625,9 +757,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الجديدة — البنفسج",
-    "latitude": 30.029933,
-    "longitude": 31.479442,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 46,
@@ -639,9 +774,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "مدينتي",
-    "latitude": 30.112325,
-    "longitude": 31.636292,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 47,
@@ -653,9 +791,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040742,
-    "longitude": 31.23785,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 48,
@@ -667,9 +808,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مصر الجديدة — هليوبوليس",
-    "latitude": 30.083942,
-    "longitude": 31.324408,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 49,
@@ -681,9 +825,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "المعادي",
-    "latitude": 29.960117,
-    "longitude": 31.257983,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 50,
@@ -695,9 +842,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "بنها",
-    "latitude": 30.469792,
-    "longitude": 31.18315,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 51,
@@ -709,9 +859,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "مصر الجديدة — ألماظة",
-    "latitude": 30.104783,
-    "longitude": 31.365508,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 52,
@@ -723,9 +876,12 @@
     "classification": "رياضي",
     "notes": null,
     "place": "مصر الجديدة — هليوبوليس",
-    "latitude": 30.08915,
-    "longitude": 31.32685,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 53,
@@ -737,9 +893,12 @@
     "classification": "تجاري",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.044925,
-    "longitude": 31.23965,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 54,
@@ -751,9 +910,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "أسيوط",
-    "latitude": 27.1798,
-    "longitude": 31.185325,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 55,
@@ -765,9 +927,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الجديدة — البنفسج",
-    "latitude": 30.030425,
-    "longitude": 31.475483,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 56,
@@ -779,9 +944,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "عزبة النخل",
-    "latitude": 30.144033,
-    "longitude": 31.328733,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 57,
@@ -793,9 +961,12 @@
     "classification": "ثقافي",
     "notes": null,
     "place": "مصر الجديدة — هليوبوليس",
-    "latitude": 30.089717,
-    "longitude": 31.321467,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 58,
@@ -807,9 +978,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "أبو رواش",
-    "latitude": 30.088175,
-    "longitude": 30.916967,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 59,
@@ -821,9 +995,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "الزيتون",
-    "latitude": 30.116933,
-    "longitude": 31.307317,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 60,
@@ -835,9 +1012,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.048425,
-    "longitude": 31.235925,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 61,
@@ -849,9 +1029,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مصر الجديدة — هليوبوليس",
-    "latitude": 30.083958,
-    "longitude": 31.321125,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 62,
@@ -863,9 +1046,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "عزبة النخل",
-    "latitude": 30.146492,
-    "longitude": 31.327108,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 63,
@@ -877,9 +1063,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "الزيتون",
-    "latitude": 30.118692,
-    "longitude": 31.313283,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 64,
@@ -891,9 +1080,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "الفيوم",
-    "latitude": 29.311758,
-    "longitude": 30.844008,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 65,
@@ -905,9 +1097,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "الجيزة",
-    "latitude": 30.013058,
-    "longitude": 31.211483,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 66,
@@ -919,9 +1114,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "المحلة الكبرى",
-    "latitude": 30.971183,
-    "longitude": 31.159917,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 67,
@@ -933,9 +1131,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "مدينة السلام",
-    "latitude": 30.147758,
-    "longitude": 31.391067,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 68,
@@ -947,9 +1148,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "أبو رواش",
-    "latitude": 30.091525,
-    "longitude": 30.917608,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 69,
@@ -961,9 +1165,12 @@
     "classification": "قصور",
     "notes": null,
     "place": "الدوحة، قطر",
-    "latitude": 25.282308,
-    "longitude": 51.530908,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 70,
@@ -975,9 +1182,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "جاردن سيتي",
-    "latitude": 30.041017,
-    "longitude": 31.229592,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 71,
@@ -989,9 +1199,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046942,
-    "longitude": 31.238892,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 72,
@@ -1003,9 +1216,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الجديدة — التجمع",
-    "latitude": 30.014983,
-    "longitude": 31.46385,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 73,
@@ -1017,9 +1233,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة الرحاب",
-    "latitude": 30.065167,
-    "longitude": 31.490033,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 74,
@@ -1031,9 +1250,12 @@
     "classification": "ثقافي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.04445,
-    "longitude": 31.235917,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 75,
@@ -1045,9 +1267,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مصر الجديدة — النزهة",
-    "latitude": 30.101292,
-    "longitude": 31.363875,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 76,
@@ -1059,9 +1284,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة العبور",
-    "latitude": 30.228167,
-    "longitude": 31.469258,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 77,
@@ -1073,9 +1301,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "المقطم",
-    "latitude": 30.013583,
-    "longitude": 31.3168,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 78,
@@ -1087,9 +1318,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.048483,
-    "longitude": 31.231725,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 79,
@@ -1101,9 +1335,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.045042,
-    "longitude": 31.234183,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 80,
@@ -1115,9 +1352,12 @@
     "classification": "صحي",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.238092,
-    "longitude": 31.606092,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 81,
@@ -1129,9 +1369,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "المهندسين",
-    "latitude": 30.051242,
-    "longitude": 31.195367,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 82,
@@ -1143,9 +1386,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.045767,
-    "longitude": 31.232742,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 83,
@@ -1157,9 +1403,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.047417,
-    "longitude": 31.239717,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 84,
@@ -1171,9 +1420,12 @@
     "classification": "صحي",
     "notes": null,
     "place": "كفر الدوار",
-    "latitude": 31.131283,
-    "longitude": 30.127125,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 85,
@@ -1185,9 +1437,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.043617,
-    "longitude": 31.237942,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 86,
@@ -1199,9 +1454,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046275,
-    "longitude": 31.234567,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 87,
@@ -1213,9 +1471,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.0424,
-    "longitude": 31.234783,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 88,
@@ -1227,9 +1488,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة الشروق",
-    "latitude": 30.238317,
-    "longitude": 31.609033,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 89,
@@ -1241,9 +1505,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "أبو رواش",
-    "latitude": 30.086017,
-    "longitude": 30.916592,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 90,
@@ -1255,9 +1522,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040833,
-    "longitude": 31.23585,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 91,
@@ -1269,9 +1539,12 @@
     "classification": "ثقافي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.043817,
-    "longitude": 31.234183,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 92,
@@ -1283,9 +1556,12 @@
     "classification": "ثقافي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040658,
-    "longitude": 31.234658,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 93,
@@ -1297,9 +1573,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "بنها",
-    "latitude": 30.468258,
-    "longitude": 31.184642,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 94,
@@ -1311,9 +1590,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "حدائق الأهرام",
-    "latitude": 29.97455,
-    "longitude": 31.13095,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 95,
@@ -1325,9 +1607,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "الفسطاط",
-    "latitude": 30.001858,
-    "longitude": 31.23635,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 96,
@@ -1339,9 +1624,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "مدينة السلام",
-    "latitude": 30.143983,
-    "longitude": 31.38515,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 97,
@@ -1353,9 +1641,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040625,
-    "longitude": 31.237133,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 98,
@@ -1367,9 +1658,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.044875,
-    "longitude": 31.236658,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 99,
@@ -1381,9 +1675,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046875,
-    "longitude": 31.2396,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 100,
@@ -1395,9 +1692,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "مدينة 6 أكتوبر",
-    "latitude": 29.989017,
-    "longitude": 30.9503,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 101,
@@ -1409,9 +1709,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "القاهرة الجديدة — التجمع",
-    "latitude": 30.015658,
-    "longitude": 31.468058,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 102,
@@ -1423,9 +1726,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.044567,
-    "longitude": 31.235783,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 103,
@@ -1437,9 +1743,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046108,
-    "longitude": 31.233833,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 104,
@@ -1451,9 +1760,12 @@
     "classification": "تجاري",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040808,
-    "longitude": 31.2335,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 105,
@@ -1465,9 +1777,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.0465,
-    "longitude": 31.23485,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 106,
@@ -1479,9 +1794,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046433,
-    "longitude": 31.237517,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 107,
@@ -1493,9 +1811,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.0477,
-    "longitude": 31.233267,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 108,
@@ -1507,9 +1828,12 @@
     "classification": "منتجعات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040917,
-    "longitude": 31.231925,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 109,
@@ -1521,9 +1845,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "مدينة العبور",
-    "latitude": 30.225317,
-    "longitude": 31.470475,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 110,
@@ -1535,9 +1862,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "بنها",
-    "latitude": 30.465683,
-    "longitude": 31.182,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 111,
@@ -1549,9 +1879,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "الإسكندرية",
-    "latitude": 31.199742,
-    "longitude": 29.922558,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 112,
@@ -1563,9 +1896,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "مدينة السلام",
-    "latitude": 30.147583,
-    "longitude": 31.385517,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 113,
@@ -1577,9 +1913,12 @@
     "classification": "ترفيهي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.041925,
-    "longitude": 31.239325,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 114,
@@ -1591,9 +1930,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.0439,
-    "longitude": 31.23785,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 115,
@@ -1605,9 +1947,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "جاردن سيتي",
-    "latitude": 30.040108,
-    "longitude": 31.232783,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 116,
@@ -1619,9 +1964,12 @@
     "classification": "تجاري",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.044517,
-    "longitude": 31.239825,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 117,
@@ -1633,9 +1981,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة",
-    "latitude": 30.0425,
-    "longitude": 31.2394,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 118,
@@ -1647,9 +1998,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.043075,
-    "longitude": 31.233725,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 119,
@@ -1661,9 +2015,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "أبو رواش",
-    "latitude": 30.086333,
-    "longitude": 30.920367,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 120,
@@ -1675,9 +2032,12 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.04195,
-    "longitude": 31.23405,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 121,
@@ -1689,9 +2049,12 @@
     "classification": "حضري",
     "notes": null,
     "place": "الكويت",
-    "latitude": 29.373358,
-    "longitude": 47.980792,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 122,
@@ -1703,9 +2066,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "المقطم",
-    "latitude": 30.01865,
-    "longitude": 31.322425,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 123,
@@ -1717,9 +2083,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.047308,
-    "longitude": 31.235967,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 124,
@@ -1731,9 +2100,12 @@
     "classification": "تجاري",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.045192,
-    "longitude": 31.237892,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 125,
@@ -1745,9 +2117,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "مصر القديمة",
-    "latitude": 30.008633,
-    "longitude": 31.229175,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 126,
@@ -1759,9 +2134,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "مدينة السلام",
-    "latitude": 30.14675,
-    "longitude": 31.3886,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 127,
@@ -1773,9 +2151,12 @@
     "classification": "صناعي",
     "notes": null,
     "place": "بنها",
-    "latitude": 30.465817,
-    "longitude": 31.184717,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 128,
@@ -1787,9 +2168,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "المحلة الكبرى",
-    "latitude": 30.972775,
-    "longitude": 31.155342,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 129,
@@ -1801,9 +2185,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "حدائق الأهرام",
-    "latitude": 29.976733,
-    "longitude": 31.138608,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 130,
@@ -1815,9 +2202,12 @@
     "classification": "صحي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.041667,
-    "longitude": 31.233933,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 131,
@@ -1829,9 +2219,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "الإمارات العربية المتحدة",
-    "latitude": 25.20565,
-    "longitude": 55.272483,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 132,
@@ -1843,9 +2236,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.043317,
-    "longitude": 31.236492,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 133,
@@ -1857,9 +2253,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.042617,
-    "longitude": 31.234183,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 134,
@@ -1871,9 +2270,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.040267,
-    "longitude": 31.233575,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 135,
@@ -1885,9 +2287,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.044408,
-    "longitude": 31.238825,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 136,
@@ -1899,9 +2304,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "بنها",
-    "latitude": 30.462617,
-    "longitude": 31.184117,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 137,
@@ -1913,9 +2321,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "الفيوم",
-    "latitude": 29.309733,
-    "longitude": 30.842075,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 138,
@@ -1927,9 +2338,12 @@
     "classification": "قصور",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.048417,
-    "longitude": 31.2373,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 139,
@@ -1941,9 +2355,12 @@
     "classification": "تجاري",
     "notes": null,
     "place": "الكويت",
-    "latitude": 29.378358,
-    "longitude": 47.980775,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 140,
@@ -1955,9 +2372,12 @@
     "classification": "فنادق",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.043033,
-    "longitude": 31.234767,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 141,
@@ -1969,9 +2389,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "الدقي",
-    "latitude": 30.035792,
-    "longitude": 31.213433,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 142,
@@ -1983,9 +2406,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.043508,
-    "longitude": 31.23695,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 143,
@@ -1997,9 +2423,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.04375,
-    "longitude": 31.23395,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 144,
@@ -2011,9 +2440,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046908,
-    "longitude": 31.232308,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 145,
@@ -2025,9 +2457,12 @@
     "classification": "صحي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.047092,
-    "longitude": 31.233658,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 146,
@@ -2039,9 +2474,12 @@
     "classification": "ثقافي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.04465,
-    "longitude": 31.2316,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 147,
@@ -2053,9 +2491,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.041967,
-    "longitude": 31.237158,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 148,
@@ -2067,9 +2508,12 @@
     "classification": "تجاري",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.045775,
-    "longitude": 31.239408,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 149,
@@ -2081,9 +2525,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "شبين الكوم",
-    "latitude": 30.557867,
-    "longitude": 31.013575,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 150,
@@ -2095,9 +2542,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "الدقي",
-    "latitude": 30.035925,
-    "longitude": 31.209517,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 151,
@@ -2109,9 +2559,12 @@
     "classification": "سكني",
     "notes": null,
     "place": "المقطم",
-    "latitude": 30.016283,
-    "longitude": 31.319892,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 152,
@@ -2123,9 +2576,12 @@
     "classification": "فيلات",
     "notes": null,
     "place": "مدينة العبور",
-    "latitude": 30.231125,
-    "longitude": 31.466517,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 153,
@@ -2137,9 +2593,12 @@
     "classification": "منتجعات",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.048217,
-    "longitude": 31.236867,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 154,
@@ -2151,9 +2610,12 @@
     "classification": "مكاتب",
     "notes": null,
     "place": "بنها",
-    "latitude": 30.461883,
-    "longitude": 31.182308,
-    "location_precision": "منطقة/مدينة مستنتجة من اسم المشروع"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   },
   {
     "id": 155,
@@ -2165,9 +2627,11 @@
     "classification": "صحي",
     "notes": null,
     "place": "القاهرة الكبرى (موقع تقديري)",
-    "latitude": 30.046108,
-    "longitude": 31.234517,
-    "location_precision": "موقع تقديري داخل القاهرة الكبرى"
+    "latitude": null,
+    "longitude": null,
+    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_status": "needs_verification",
+    "images": [],
+    "portfolio_url": ""
   }
 ]
-
