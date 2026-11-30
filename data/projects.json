@@ -45,12 +45,13 @@
     "classification": "تعليمي",
     "notes": null,
     "place": "مدينة بدر",
-    "latitude": null,
-    "longitude": null,
-    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
-    "location_status": "needs_verification",
+    "latitude": 30.16916,
+    "longitude": 31.71478,
+    "location_precision": "إحداثيات موقع المشروع مقدمة مباشرة من المستخدم",
+    "location_status": "verified",
     "images": [],
-    "portfolio_url": ""
+    "portfolio_url": "",
+    "location_source_url": "https://maps.app.goo.gl/RKtCAvWr5Xqiv3m49"
   },
   {
     "id": 4,
