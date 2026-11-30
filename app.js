@@ -104,12 +104,22 @@ function getDirectionsUrl(project) {
 function showProjectOnMap(id) {
   const project = state.projects.find((item) => item.id === id);
   if (!project || !Number.isFinite(project.latitude) || !Number.isFinite(project.longitude)) return;
-  selectProject(id, true);
-  requestAnimationFrame(() => {
+
+  state.selectedId = id;
+  render();
+
+  const moveToProject = () => {
+    map.stop();
+    map.invalidateSize({ pan: false });
+    map.setView([project.latitude, project.longitude], 16, { animate: false });
+
     markers.eachLayer((marker) => {
       if (marker.projectId === id) marker.openPopup();
     });
-  });
+  };
+
+  requestAnimationFrame(() => requestAnimationFrame(moveToProject));
+  setTimeout(moveToProject, 250);
 }
 
 function renderMarkers(filtered) {
