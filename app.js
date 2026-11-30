@@ -100,15 +100,13 @@ function renderMarkers(filtered) {
   filtered.filter((project) => Number.isFinite(project.latitude) && Number.isFinite(project.longitude)).forEach((project) => {
     const selected = project.id === state.selectedId;
     const markerColor = CATEGORY_COLORS[project.classification] || FALLBACK_COLOR;
-    const marker = L.marker([project.latitude, project.longitude], {
-      icon: L.divIcon({
-        className: 'project-pin-wrapper',
-        html: `<span style="display:block;width:${selected ? 38 : 30}px;height:${selected ? 49 : 40}px;filter:drop-shadow(0 2px 3px rgba(24,35,53,.38))"><svg viewBox="0 0 32 42" width="100%" height="100%" aria-hidden="true"><path d="M16 1.5C7.9 1.5 1.5 7.9 1.5 16c0 10.1 14.5 24.5 14.5 24.5S30.5 26.1 30.5 16C30.5 7.9 24.1 1.5 16 1.5Z" fill="${markerColor}" stroke="#fffdf9" stroke-width="2.5"/><circle cx="16" cy="16" r="5.2" fill="#fffdf9"/></svg></span>`,
-        iconSize: selected ? [38, 49] : [30, 40],
-        iconAnchor: selected ? [19, 47] : [15, 38],
-        popupAnchor: [0, -38],
-      }),
-      zIndexOffset: selected ? 1000 : 0,
+    const marker = L.circleMarker([project.latitude, project.longitude], {
+      radius: selected ? 11 : 8,
+      color: '#fffdf9',
+      weight: selected ? 4 : 3,
+      fillColor: markerColor,
+      fillOpacity: 1,
+      opacity: 1,
     }).bindPopup(`<span class="map-popup-code">${escapeHtml(project.original_folder_code)}</span><h3 class="map-popup-title">${escapeHtml(project.title)}</h3><p class="map-popup-place">${escapeHtml(project.place)} · ${project.archive_year}</p>${project.project_status ? `<p class="map-popup-stage">${escapeHtml(project.project_status)}</p>` : ''}`);
     marker.on('click', () => selectProject(project.id, false));
     marker.addTo(markers);
@@ -207,14 +205,14 @@ async function loadProjects() {
     bindEvents();
     render();
     const initialProject = state.projects.find((project) => project.id === state.selectedId);
-    requestAnimationFrame(() => {
-      map.invalidateSize(true);
+    const refreshMap = () => {
+      map.invalidateSize({ pan: false });
       if (initialProject && Number.isFinite(initialProject.latitude) && Number.isFinite(initialProject.longitude)) {
         map.setView([initialProject.latitude, initialProject.longitude], 14);
       }
-    });
-    const mapResizeObserver = new ResizeObserver(() => map.invalidateSize({ pan: false }));
-    mapResizeObserver.observe(document.querySelector('.map-panel'));
+    };
+    requestAnimationFrame(() => requestAnimationFrame(refreshMap));
+    window.addEventListener('load', refreshMap, { once: true });
     window.addEventListener('resize', () => map.invalidateSize({ pan: false }));
   } catch (error) {
     els.status.textContent = 'تعذر تحميل قاعدة بيانات المشاريع.';
