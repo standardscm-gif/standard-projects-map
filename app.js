@@ -43,8 +43,8 @@ const satelliteLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/
   attribution: 'Tiles &copy; Esri — Sources: Esri, Maxar, Earthstar Geographics, and the GIS User Community',
   maxZoom: 19,
 });
-streetLayer.addTo(map);
-L.control.layers({ 'خريطة الشوارع': streetLayer, 'القمر الصناعي': satelliteLayer }, null, { position: 'topright', collapsed: false }).addTo(map);
+satelliteLayer.addTo(map);
+L.control.layers({ 'القمر الصناعي': satelliteLayer, 'خريطة الشوارع': streetLayer }, null, { position: 'topright', collapsed: false }).addTo(map);
 const markers = L.layerGroup().addTo(map);
 
 function escapeHtml(value) {
