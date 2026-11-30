@@ -73,23 +73,6 @@
     "project_status": "تعديل تصميم واعتماد هيئة أبنية تعليمية"
   },
   {
-    "id": 5,
-    "archive_year": 2026,
-    "original_folder_code": "202603",
-    "title": "حضانة العبور",
-    "windows_last_modified": "03/03/2026",
-    "design_date": "يناير 2026",
-    "classification": "تعليمي",
-    "notes": null,
-    "place": "مدينة العبور",
-    "latitude": null,
-    "longitude": null,
-    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
-    "location_status": "needs_verification",
-    "images": [],
-    "portfolio_url": ""
-  },
-  {
     "id": 6,
     "archive_year": 2026,
     "original_folder_code": "202602",
