@@ -40,6 +40,7 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 19,
 }).addTo(map);
 const markers = L.layerGroup().addTo(map);
+const projectMarkers = new Map();
 
 function escapeHtml(value) {
   return String(value).replace(/[&<>'"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[character]);
@@ -102,28 +103,25 @@ function getDirectionsUrl(project) {
 }
 
 function showProjectOnMap(id) {
-  const project = state.projects.find((item) => item.id === id);
+  const project = state.projects.find((item) => item.id === Number(id));
   if (!project || !Number.isFinite(project.latitude) || !Number.isFinite(project.longitude)) return;
 
-  state.selectedId = id;
+  state.selectedId = project.id;
   render();
 
-  const moveToProject = () => {
-    map.stop();
-    map.invalidateSize({ pan: false });
-    map.setView([project.latitude, project.longitude], 16, { animate: false });
-
-    markers.eachLayer((marker) => {
-      if (marker.projectId === id) marker.openPopup();
-    });
-  };
-
-  requestAnimationFrame(() => requestAnimationFrame(moveToProject));
-  setTimeout(moveToProject, 250);
+  const marker = projectMarkers.get(project.id);
+  map.stop();
+  map.invalidateSize({ pan: false });
+  map.setView([project.latitude, project.longitude], 16, { animate: false });
+  if (marker) {
+    marker.openPopup();
+    marker.bringToFront();
+  }
 }
 
 function renderMarkers(filtered) {
   markers.clearLayers();
+  projectMarkers.clear();
   filtered.filter((project) => Number.isFinite(project.latitude) && Number.isFinite(project.longitude)).forEach((project) => {
     const selected = project.id === state.selectedId;
     const markerColor = CATEGORY_COLORS[project.classification] || FALLBACK_COLOR;
@@ -138,6 +136,7 @@ function renderMarkers(filtered) {
     marker.projectId = project.id;
     marker.on('click', () => selectProject(project.id, false));
     marker.addTo(markers);
+    projectMarkers.set(project.id, marker);
   });
 }
 
