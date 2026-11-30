@@ -117,6 +117,11 @@ function renderSelectedProject(filtered) {
     return;
   }
   state.selectedId = project.id;
+  const hasVerifiedCoordinates = Number.isFinite(project.latitude) && Number.isFinite(project.longitude);
+  const locationLabel = hasVerifiedCoordinates ? 'موقع المشروع مؤكد' : 'الموقع المرشح (بحاجة للتحقق)';
+  const locationNote = hasVerifiedCoordinates
+    ? 'تم اعتماد إحداثيات موقع المشروع، ويظهر دبوسه على الخريطة.'
+    : 'لن يظهر دبوس على الخريطة قبل اعتماد الإحداثيات.';
   els.selected.innerHTML = `
     <article class="selection-card">
       <span class="selection-code">${escapeHtml(project.original_folder_code)}</span>
@@ -124,10 +129,10 @@ function renderSelectedProject(filtered) {
       <dl class="project-meta">
         <div><dt>التصنيف</dt><dd>${escapeHtml(project.classification)}</dd></div>
         <div><dt>سنة الأرشيف</dt><dd>${project.archive_year}</dd></div>
-        <div class="wide"><dt>الموقع المرشح (بحاجة للتحقق)</dt><dd>${escapeHtml(project.place || "غير محدد")}</dd></div>
+        <div class="wide"><dt>${locationLabel}</dt><dd>${escapeHtml(project.place || "غير محدد")}</dd></div>
         <div><dt>تاريخ التصميم</dt><dd>${escapeHtml(project.design_date)}</dd></div>
       </dl>
-      <small class="precision-note">${escapeHtml(project.location_precision)}. لن يظهر دبوس على الخريطة قبل اعتماد الإحداثيات.</small>
+      <small class="precision-note">${escapeHtml(project.location_precision)}. ${locationNote}</small>
     </article>`;
 }
 
