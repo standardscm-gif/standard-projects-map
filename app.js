@@ -95,6 +95,12 @@ function renderStats(filtered) {
   els.status.textContent = `${formatNumber(state.projects.length)} مشروعًا في الأرشيف · ${formatNumber(verifiedLocations)} موقع مؤكد`;
 }
 
+function getDirectionsUrl(project) {
+  if (!project || !Number.isFinite(project.latitude) || !Number.isFinite(project.longitude)) return '';
+  const destination = encodeURIComponent(`${project.latitude},${project.longitude}`);
+  return `https://www.google.com/maps/dir/?api=1&destination=${destination}&travelmode=driving`;
+}
+
 function renderMarkers(filtered) {
   markers.clearLayers();
   filtered.filter((project) => Number.isFinite(project.latitude) && Number.isFinite(project.longitude)).forEach((project) => {
@@ -107,7 +113,7 @@ function renderMarkers(filtered) {
       fillColor: markerColor,
       fillOpacity: 1,
       opacity: 1,
-    }).bindPopup(`<span class="map-popup-code">${escapeHtml(project.original_folder_code)}</span><h3 class="map-popup-title">${escapeHtml(project.title)}</h3><p class="map-popup-place">${escapeHtml(project.place)} · ${project.archive_year}</p>${project.project_status ? `<p class="map-popup-stage">${escapeHtml(project.project_status)}</p>` : ''}`);
+    }).bindPopup(`<span class="map-popup-code">${escapeHtml(project.original_folder_code)}</span><h3 class="map-popup-title">${escapeHtml(project.title)}</h3><p class="map-popup-place">${escapeHtml(project.place)} · ${project.archive_year}</p>${project.project_status ? `<p class="map-popup-stage">${escapeHtml(project.project_status)}</p>` : ''}<a class="directions-link" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">احصل على الاتجاهات ↗</a>`);
     marker.on('click', () => selectProject(project.id, false));
     marker.addTo(markers);
   });
@@ -139,6 +145,7 @@ function renderSelectedProject(filtered) {
         <div><dt>تاريخ التصميم</dt><dd>${escapeHtml(project.design_date)}</dd></div>
       </dl>
       <small class="precision-note">${escapeHtml(project.location_precision)}. ${locationNote}</small>
+      ${hasVerifiedCoordinates ? `<a class="directions-button" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">احصل على الاتجاهات عبر Google Maps ↗</a>` : ''}
     </article>`;
 }
 
@@ -163,6 +170,7 @@ function renderProjectList(filtered) {
           <span class="year-badge">${project.archive_year}</span>
         </span>
       </button>
+      ${Number.isFinite(project.latitude) && Number.isFinite(project.longitude) ? `<a class="list-directions-link" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">الاتجاهات ↗</a>` : ''}
     </li>`).join('');
   els.results.querySelectorAll('[data-project-id]').forEach((button) => button.addEventListener('click', () => selectProject(Number(button.dataset.projectId))));
 }
