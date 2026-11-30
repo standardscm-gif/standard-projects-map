@@ -35,16 +35,10 @@ const els = {
 const state = { projects: [], selectedId: null, classification: 'all', year: 'all', query: '' };
 const map = L.map('map', { zoomControl: false, minZoom: 4, maxBounds: [[19, 21], [35, 57]] }).setView([29.95, 31.68], 8);
 L.control.zoom({ position: 'topleft' }).addTo(map);
-const streetLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap contributors',
   maxZoom: 19,
-});
-const satelliteLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-  attribution: 'Tiles &copy; Esri — Sources: Esri, Maxar, Earthstar Geographics, and the GIS User Community',
-  maxZoom: 19,
-});
-satelliteLayer.addTo(map);
-L.control.layers({ 'القمر الصناعي': satelliteLayer, 'خريطة الشوارع': streetLayer }, null, { position: 'topright', collapsed: false }).addTo(map);
+}).addTo(map);
 const markers = L.layerGroup().addTo(map);
 
 function escapeHtml(value) {
