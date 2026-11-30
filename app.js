@@ -33,12 +33,18 @@ const els = {
 };
 
 const state = { projects: [], selectedId: null, classification: 'all', year: 'all', query: '' };
-const map = L.map('map', { zoomControl: false, minZoom: 4, maxBounds: [[19, 21], [35, 57]] }).setView([29.65, 31.65], 6);
+const map = L.map('map', { zoomControl: false, minZoom: 4, maxBounds: [[19, 21], [35, 57]] }).setView([29.95, 31.68], 8);
 L.control.zoom({ position: 'topleft' }).addTo(map);
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+const streetLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap contributors',
   maxZoom: 19,
-}).addTo(map);
+});
+const satelliteLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+  attribution: 'Tiles &copy; Esri — Sources: Esri, Maxar, Earthstar Geographics, and the GIS User Community',
+  maxZoom: 19,
+});
+streetLayer.addTo(map);
+L.control.layers({ 'خريطة الشوارع': streetLayer, 'القمر الصناعي': satelliteLayer }, null, { position: 'topright', collapsed: false }).addTo(map);
 const markers = L.layerGroup().addTo(map);
 
 function escapeHtml(value) {
@@ -62,7 +68,7 @@ function getFilteredProjects() {
 function selectProject(id, centerMap = true) {
   state.selectedId = id;
   const project = state.projects.find((item) => item.id === id);
-  if (project && centerMap && Number.isFinite(project.latitude) && Number.isFinite(project.longitude)) map.flyTo([project.latitude, project.longitude], Math.max(map.getZoom(), 10), { duration: .55 });
+  if (project && centerMap && Number.isFinite(project.latitude) && Number.isFinite(project.longitude)) map.flyTo([project.latitude, project.longitude], Math.max(map.getZoom(), 13), { duration: .55 });
   render();
   requestAnimationFrame(() => document.querySelector(`[data-project-id="${id}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
 }
@@ -183,7 +189,7 @@ function resetFilters() {
   els.classification.value = 'all';
   els.year.value = 'all';
   render();
-  map.flyTo([29.65, 31.65], 6, { duration: .55 });
+  map.flyTo([29.95, 31.68], 8, { duration: .55 });
 }
 
 function bindEvents() {
