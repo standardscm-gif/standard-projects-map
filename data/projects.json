@@ -8,13 +8,14 @@
     "design_date": "يوليو 2026",
     "classification": "تعليمي",
     "notes": null,
-    "place": "مدينة العبور",
-    "latitude": null,
-    "longitude": null,
-    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
-    "location_status": "needs_verification",
+    "place": "العبور الجديدة",
+    "latitude": 30.17875,
+    "longitude": 31.5748611111,
+    "location_precision": "إحداثيات موقع المشروع مقدمة مباشرة من المستخدم عبر Google Maps",
+    "location_status": "verified",
     "images": [],
-    "portfolio_url": ""
+    "portfolio_url": "",
+    "location_source_url": "https://maps.app.goo.gl/6j1EZscEJDnRGzqD6"
   },
   {
     "id": 2,
