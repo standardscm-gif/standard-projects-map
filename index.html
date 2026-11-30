@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="خريطة مشاريع STANDARD PORTFOLIO" />
+    <title>STANDARD PORTFOLIO — خريطة المشاريع</title>
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <noscript>يلزم تفعيل JavaScript لعرض الخريطة التفاعلية.</noscript>
+    <main class="site-shell">
+      <header class="masthead">
+        <a class="brand" href="./" aria-label="العودة إلى خريطة المشاريع">
+          <span>STANDARD</span>
+          <strong>PORTFOLIO</strong>
+        </a>
+        <div class="masthead-copy">
+          <p class="eyebrow">ARCHIVE / 2004—2026</p>
+          <h1>خريطة المشاريع</h1>
+          <p>أرشيف مكاني قابل للبحث لمشروعات التصميم والمباني.</p>
+        </div>
+        <p id="archive-status" class="archive-status" aria-live="polite">جارٍ تحميل الأرشيف…</p>
+      </header>
+
+      <section class="workspace" aria-label="استكشاف أرشيف المشاريع">
+        <aside class="control-panel" aria-label="البحث والتصفية">
+          <div class="panel-heading">
+            <p class="eyebrow">EXPLORE</p>
+            <h2>ابحث وفلتر</h2>
+          </div>
+
+          <label class="field-label" for="project-search">اسم المشروع أو الكود أو الموقع</label>
+          <input id="project-search" class="text-input" type="search" placeholder="مثال: الشروق، مدرسة، 2026" autocomplete="off" />
+
+          <div class="filter-grid">
+            <div>
+              <label class="field-label" for="classification-filter">التصنيف</label>
+              <select id="classification-filter"></select>
+            </div>
+            <div>
+              <label class="field-label" for="year-filter">سنة الأرشيف</label>
+              <select id="year-filter"></select>
+            </div>
+          </div>
+
+          <button id="reset-filters" class="text-button" type="button">إعادة ضبط الفلاتر</button>
+
+          <dl class="archive-facts" aria-label="ملخص الأرشيف">
+            <div>
+              <dt>المعروض</dt>
+              <dd id="result-count">—</dd>
+            </div>
+            <div>
+              <dt>التصنيفات</dt>
+              <dd id="classification-count">—</dd>
+            </div>
+            <div>
+              <dt>المواقع</dt>
+              <dd id="place-count">—</dd>
+            </div>
+          </dl>
+
+          <div class="legend-block" aria-label="دليل الألوان">
+            <p class="field-label">دليل التصنيفات</p>
+            <ul id="category-legend" class="category-legend"></ul>
+          </div>
+        </aside>
+
+        <section class="map-panel" aria-label="خريطة مواقع المشاريع">
+          <div id="map" role="application" aria-label="خريطة تفاعلية لمواقع المشاريع"></div>
+          <p class="map-note">تُعرض المواقع على مستوى المدينة أو المنطقة؛ راجع حالة دقة الموقع داخل بطاقة المشروع.</p>
+        </section>
+
+        <aside class="projects-panel" aria-label="نتائج المشاريع">
+          <div id="selected-project" class="selected-project"></div>
+          <div class="results-heading">
+            <h2>المشاريع</h2>
+            <p id="results-summary" aria-live="polite"></p>
+          </div>
+          <ol id="project-list" class="project-list"></ol>
+        </aside>
+      </section>
+    </main>
+
+    <template id="empty-state-template">
+      <div class="empty-state">
+        <p>لا توجد نتائج مطابقة لهذه الفلاتر.</p>
+        <button class="text-button" type="button" data-reset>إظهار كل المشاريع</button>
+      </div>
+    </template>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
+
