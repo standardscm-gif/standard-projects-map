@@ -62,7 +62,7 @@ function getFilteredProjects() {
 function selectProject(id, centerMap = true) {
   state.selectedId = id;
   const project = state.projects.find((item) => item.id === id);
-  if (project && centerMap) map.flyTo([project.latitude, project.longitude], Math.max(map.getZoom(), 10), { duration: .55 });
+  if (project && centerMap && Number.isFinite(project.latitude) && Number.isFinite(project.longitude)) map.flyTo([project.latitude, project.longitude], Math.max(map.getZoom(), 10), { duration: .55 });
   render();
   requestAnimationFrame(() => document.querySelector(`[data-project-id="${id}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
 }
@@ -86,14 +86,15 @@ function renderLegend() {
 function renderStats(filtered) {
   els.resultCount.textContent = formatNumber(filtered.length);
   els.classificationCount.textContent = formatNumber(new Set(filtered.map((project) => project.classification)).size);
-  els.placeCount.textContent = formatNumber(new Set(filtered.map((project) => project.place)).size);
+  els.placeCount.textContent = formatNumber(filtered.filter((project) => Number.isFinite(project.latitude) && Number.isFinite(project.longitude)).length);
   els.summary.textContent = `${formatNumber(filtered.length)} نتيجة`;
-  els.status.textContent = `${formatNumber(state.projects.length)} مشروعًا موثقًا`;
+  const verifiedLocations = state.projects.filter((project) => Number.isFinite(project.latitude) && Number.isFinite(project.longitude)).length;
+  els.status.textContent = `${formatNumber(state.projects.length)} مشروعًا في الأرشيف · ${formatNumber(verifiedLocations)} موقع مؤكد`;
 }
 
 function renderMarkers(filtered) {
   markers.clearLayers();
-  filtered.forEach((project) => {
+  filtered.filter((project) => Number.isFinite(project.latitude) && Number.isFinite(project.longitude)).forEach((project) => {
     const selected = project.id === state.selectedId;
     const marker = L.circleMarker([project.latitude, project.longitude], {
       radius: selected ? 9 : 6,
@@ -123,11 +124,10 @@ function renderSelectedProject(filtered) {
       <dl class="project-meta">
         <div><dt>التصنيف</dt><dd>${escapeHtml(project.classification)}</dd></div>
         <div><dt>سنة الأرشيف</dt><dd>${project.archive_year}</dd></div>
-        <div class="wide"><dt>الموقع</dt><dd>${escapeHtml(project.place)}</dd></div>
+        <div class="wide"><dt>الموقع المرشح (بحاجة للتحقق)</dt><dd>${escapeHtml(project.place || "غير محدد")}</dd></div>
         <div><dt>تاريخ التصميم</dt><dd>${escapeHtml(project.design_date)}</dd></div>
-        <div><dt>آخر تعديل أرشيفي</dt><dd>${escapeHtml(project.windows_last_modified)}</dd></div>
       </dl>
-      <small class="precision-note">دقة الموقع: ${escapeHtml(project.location_precision)}</small>
+      <small class="precision-note">${escapeHtml(project.location_precision)}. لن يظهر دبوس على الخريطة قبل اعتماد الإحداثيات.</small>
     </article>`;
 }
 
