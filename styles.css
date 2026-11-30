@@ -162,3 +162,14 @@ button { cursor: pointer; }
   .archive-facts { gap: 4px; }
 }
 
+
+
+/* Custom project pins */
+.project-pin-wrapper { background: transparent; border: 0; }
+.project-pin { display: block; width: 30px; height: 40px; filter: drop-shadow(0 2px 3px rgba(24,35,53,.32)); transform-origin: 50% 95%; transition: transform .18s ease, filter .18s ease; }
+.project-pin svg { display: block; width: 100%; height: 100%; }
+.project-pin.is-selected { width: 38px; height: 49px; filter: drop-shadow(0 3px 5px rgba(24,35,53,.38)); }
+.project-stage-badge { display: inline-flex; align-items: center; width: fit-content; margin: 0 0 12px; padding: 5px 10px; border: 1px solid #c9a65b; background: #f7efd9; color: #76571b; font-size: 10px; font-weight: 600; line-height: 1.7; }
+.project-stage-badge::before { content: ''; width: 6px; height: 6px; margin-left: 7px; border-radius: 50%; background: #b88b32; }
+.project-stage-badge--small { margin: 7px 0 0; padding: 3px 7px; font-size: 9px; }
+.map-popup-stage { display: inline-block; margin: 8px 0 0; padding: 3px 7px; background: #f7efd9; color: #76571b; font-size: 10px; }
