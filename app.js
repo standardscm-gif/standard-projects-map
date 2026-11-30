@@ -1,0 +1,203 @@
+/* global L */
+
+const CATEGORY_COLORS = {
+  'تعليمي': '#285eb9',
+  'صحي': '#c34a8c',
+  'سكني': '#648b59',
+  'فيلات': '#9c6b32',
+  'تجاري': '#7756a8',
+  'صناعي': '#3a8585',
+  'مكاتب': '#424c5c',
+  'ثقافي': '#bd6f2c',
+  'رياضي': '#5373b9',
+  'منتجعات': '#2586a9',
+  'قصور': '#8e3e4d',
+  'ترفيهي': '#d03f4b',
+  'حضري': '#59656f',
+};
+
+const FALLBACK_COLOR = '#182335';
+const els = {
+  search: document.querySelector('#project-search'),
+  classification: document.querySelector('#classification-filter'),
+  year: document.querySelector('#year-filter'),
+  reset: document.querySelector('#reset-filters'),
+  resultCount: document.querySelector('#result-count'),
+  classificationCount: document.querySelector('#classification-count'),
+  placeCount: document.querySelector('#place-count'),
+  status: document.querySelector('#archive-status'),
+  legend: document.querySelector('#category-legend'),
+  results: document.querySelector('#project-list'),
+  summary: document.querySelector('#results-summary'),
+  selected: document.querySelector('#selected-project'),
+};
+
+const state = { projects: [], selectedId: null, classification: 'all', year: 'all', query: '' };
+const map = L.map('map', { zoomControl: false, minZoom: 4, maxBounds: [[19, 21], [35, 57]] }).setView([29.65, 31.65], 6);
+L.control.zoom({ position: 'topleft' }).addTo(map);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; OpenStreetMap contributors',
+  maxZoom: 19,
+}).addTo(map);
+const markers = L.layerGroup().addTo(map);
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>'"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[character]);
+}
+
+function formatNumber(value) {
+  return new Intl.NumberFormat('ar-EG').format(value);
+}
+
+function getFilteredProjects() {
+  const query = state.query.trim().toLocaleLowerCase('ar-EG');
+  return state.projects.filter((project) => {
+    const haystack = `${project.title} ${project.original_folder_code} ${project.place} ${project.classification} ${project.archive_year}`.toLocaleLowerCase('ar-EG');
+    return (state.classification === 'all' || project.classification === state.classification)
+      && (state.year === 'all' || project.archive_year === Number(state.year))
+      && (!query || haystack.includes(query));
+  }).sort((a, b) => b.archive_year - a.archive_year || b.original_folder_code.localeCompare(a.original_folder_code));
+}
+
+function selectProject(id, centerMap = true) {
+  state.selectedId = id;
+  const project = state.projects.find((item) => item.id === id);
+  if (project && centerMap) map.flyTo([project.latitude, project.longitude], Math.max(map.getZoom(), 10), { duration: .55 });
+  render();
+  requestAnimationFrame(() => document.querySelector(`[data-project-id="${id}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+}
+
+function renderFilters() {
+  const categories = [...new Set(state.projects.map((project) => project.classification))].sort((a, b) => a.localeCompare(b, 'ar'));
+  const years = [...new Set(state.projects.map((project) => project.archive_year))].sort((a, b) => b - a);
+  els.classification.innerHTML = `<option value="all">كل التصنيفات</option>${categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join('')}`;
+  els.year.innerHTML = `<option value="all">كل السنوات</option>${years.map((year) => `<option value="${year}">${year}</option>`).join('')}`;
+  els.classification.value = state.classification;
+  els.year.value = state.year;
+}
+
+function renderLegend() {
+  const counts = new Map(state.projects.map((project) => [project.classification, 0]));
+  state.projects.forEach((project) => counts.set(project.classification, counts.get(project.classification) + 1));
+  els.legend.innerHTML = [...counts.entries()].sort(([a], [b]) => a.localeCompare(b, 'ar')).map(([category, count]) => `
+    <li><span class="category-dot" style="background:${CATEGORY_COLORS[category] || FALLBACK_COLOR}"></span><span>${escapeHtml(category)}</span><span class="count">${formatNumber(count)}</span></li>`).join('');
+}
+
+function renderStats(filtered) {
+  els.resultCount.textContent = formatNumber(filtered.length);
+  els.classificationCount.textContent = formatNumber(new Set(filtered.map((project) => project.classification)).size);
+  els.placeCount.textContent = formatNumber(new Set(filtered.map((project) => project.place)).size);
+  els.summary.textContent = `${formatNumber(filtered.length)} نتيجة`;
+  els.status.textContent = `${formatNumber(state.projects.length)} مشروعًا موثقًا`;
+}
+
+function renderMarkers(filtered) {
+  markers.clearLayers();
+  filtered.forEach((project) => {
+    const selected = project.id === state.selectedId;
+    const marker = L.circleMarker([project.latitude, project.longitude], {
+      radius: selected ? 9 : 6,
+      fillColor: CATEGORY_COLORS[project.classification] || FALLBACK_COLOR,
+      color: selected ? '#ffffff' : '#182335',
+      weight: selected ? 3 : 1,
+      fillOpacity: selected ? 1 : .82,
+    }).bindPopup(`<span class="map-popup-code">${escapeHtml(project.original_folder_code)}</span><h3 class="map-popup-title">${escapeHtml(project.title)}</h3><p class="map-popup-place">${escapeHtml(project.place)} · ${project.archive_year}</p>`);
+    marker.on('click', () => selectProject(project.id, false));
+    marker.addTo(markers);
+  });
+}
+
+function renderSelectedProject(filtered) {
+  let project = filtered.find((item) => item.id === state.selectedId);
+  if (!project && filtered.length) project = filtered[0];
+  if (!project) {
+    state.selectedId = null;
+    els.selected.innerHTML = '<p class="selection-placeholder">اختر مشروعًا من القائمة أو من الخريطة لعرض بياناته.</p>';
+    return;
+  }
+  state.selectedId = project.id;
+  els.selected.innerHTML = `
+    <article class="selection-card">
+      <span class="selection-code">${escapeHtml(project.original_folder_code)}</span>
+      <h3>${escapeHtml(project.title)}</h3>
+      <dl class="project-meta">
+        <div><dt>التصنيف</dt><dd>${escapeHtml(project.classification)}</dd></div>
+        <div><dt>سنة الأرشيف</dt><dd>${project.archive_year}</dd></div>
+        <div class="wide"><dt>الموقع</dt><dd>${escapeHtml(project.place)}</dd></div>
+        <div><dt>تاريخ التصميم</dt><dd>${escapeHtml(project.design_date)}</dd></div>
+        <div><dt>آخر تعديل أرشيفي</dt><dd>${escapeHtml(project.windows_last_modified)}</dd></div>
+      </dl>
+      <small class="precision-note">دقة الموقع: ${escapeHtml(project.location_precision)}</small>
+    </article>`;
+}
+
+function renderProjectList(filtered) {
+  if (!filtered.length) {
+    const emptyState = document.querySelector('#empty-state-template').content.cloneNode(true);
+    els.results.replaceChildren(emptyState);
+    els.results.querySelector('[data-reset]').addEventListener('click', resetFilters);
+    return;
+  }
+  els.results.innerHTML = filtered.map((project) => `
+    <li>
+      <button class="project-row ${project.id === state.selectedId ? 'is-selected' : ''}" type="button" data-project-id="${project.id}">
+        <span class="project-row-content">
+          <span>
+            <span class="project-code">${escapeHtml(project.original_folder_code)}</span>
+            <h3>${escapeHtml(project.title)}</h3>
+            <p>${escapeHtml(project.place)}</p>
+            <span class="classification-label">${escapeHtml(project.classification)}</span>
+          </span>
+          <span class="year-badge">${project.archive_year}</span>
+        </span>
+      </button>
+    </li>`).join('');
+  els.results.querySelectorAll('[data-project-id]').forEach((button) => button.addEventListener('click', () => selectProject(Number(button.dataset.projectId))));
+}
+
+function render() {
+  const filtered = getFilteredProjects();
+  if (state.selectedId && !filtered.some((project) => project.id === state.selectedId)) state.selectedId = filtered[0]?.id || null;
+  renderStats(filtered);
+  renderSelectedProject(filtered);
+  renderMarkers(filtered);
+  renderProjectList(filtered);
+}
+
+function resetFilters() {
+  state.query = '';
+  state.classification = 'all';
+  state.year = 'all';
+  els.search.value = '';
+  els.classification.value = 'all';
+  els.year.value = 'all';
+  render();
+  map.flyTo([29.65, 31.65], 6, { duration: .55 });
+}
+
+function bindEvents() {
+  els.search.addEventListener('input', (event) => { state.query = event.target.value; render(); });
+  els.classification.addEventListener('change', (event) => { state.classification = event.target.value; render(); });
+  els.year.addEventListener('change', (event) => { state.year = event.target.value; render(); });
+  els.reset.addEventListener('click', resetFilters);
+}
+
+async function loadProjects() {
+  try {
+    const response = await fetch('./data/projects.json');
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    state.projects = await response.json();
+    state.selectedId = state.projects[0]?.id || null;
+    renderFilters();
+    renderLegend();
+    bindEvents();
+    render();
+  } catch (error) {
+    els.status.textContent = 'تعذر تحميل قاعدة بيانات المشاريع.';
+    els.selected.innerHTML = '<p class="selection-placeholder">شغّل الموقع من خادم محلي وفق تعليمات README.</p>';
+    console.error(error);
+  }
+}
+
+loadProjects();
+
