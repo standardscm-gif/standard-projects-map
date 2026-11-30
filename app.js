@@ -101,6 +101,17 @@ function getDirectionsUrl(project) {
   return `https://www.google.com/maps/dir/?api=1&destination=${destination}&travelmode=driving`;
 }
 
+function showProjectOnMap(id) {
+  const project = state.projects.find((item) => item.id === id);
+  if (!project || !Number.isFinite(project.latitude) || !Number.isFinite(project.longitude)) return;
+  selectProject(id, true);
+  requestAnimationFrame(() => {
+    markers.eachLayer((marker) => {
+      if (marker.projectId === id) marker.openPopup();
+    });
+  });
+}
+
 function renderMarkers(filtered) {
   markers.clearLayers();
   filtered.filter((project) => Number.isFinite(project.latitude) && Number.isFinite(project.longitude)).forEach((project) => {
@@ -114,6 +125,7 @@ function renderMarkers(filtered) {
       fillOpacity: 1,
       opacity: 1,
     }).bindPopup(`<span class="map-popup-code">${escapeHtml(project.original_folder_code)}</span><h3 class="map-popup-title">${escapeHtml(project.title)}</h3><p class="map-popup-place">${escapeHtml(project.place)} · ${project.archive_year}</p>${project.project_status ? `<p class="map-popup-stage">${escapeHtml(project.project_status)}</p>` : ''}<a class="directions-link" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">احصل على الاتجاهات ↗</a>`);
+    marker.projectId = project.id;
     marker.on('click', () => selectProject(project.id, false));
     marker.addTo(markers);
   });
@@ -145,8 +157,9 @@ function renderSelectedProject(filtered) {
         <div><dt>تاريخ التصميم</dt><dd>${escapeHtml(project.design_date)}</dd></div>
       </dl>
       <small class="precision-note">${escapeHtml(project.location_precision)}. ${locationNote}</small>
-      ${hasVerifiedCoordinates ? `<a class="directions-button" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">احصل على الاتجاهات عبر Google Maps ↗</a>` : ''}
+      ${hasVerifiedCoordinates ? `<div class="location-actions"><button class="show-map-button" type="button" data-show-map="${project.id}">اعرض الموقع على الخريطة</button><a class="directions-button" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">احصل على الاتجاهات عبر Google Maps ↗</a></div>` : ''}
     </article>`;
+  els.selected.querySelector('[data-show-map]')?.addEventListener('click', () => showProjectOnMap(project.id));
 }
 
 function renderProjectList(filtered) {
@@ -170,9 +183,10 @@ function renderProjectList(filtered) {
           <span class="year-badge">${project.archive_year}</span>
         </span>
       </button>
-      ${Number.isFinite(project.latitude) && Number.isFinite(project.longitude) ? `<a class="list-directions-link" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">الاتجاهات ↗</a>` : ''}
+      ${Number.isFinite(project.latitude) && Number.isFinite(project.longitude) ? `<span class="list-location-actions"><button class="list-show-map" type="button" data-show-map="${project.id}">عرض على الخريطة</button><a class="list-directions-link" href="${getDirectionsUrl(project)}" target="_blank" rel="noopener noreferrer">الاتجاهات ↗</a></span>` : ''}
     </li>`).join('');
   els.results.querySelectorAll('[data-project-id]').forEach((button) => button.addEventListener('click', () => selectProject(Number(button.dataset.projectId))));
+  els.results.querySelectorAll('[data-show-map]').forEach((button) => button.addEventListener('click', () => showProjectOnMap(Number(button.dataset.showMap))));
 }
 
 function render() {
