@@ -100,7 +100,7 @@ function renderMarkers(filtered) {
     const marker = L.marker([project.latitude, project.longitude], {
       icon: L.divIcon({
         className: 'project-pin-wrapper',
-        html: `<span class="project-pin ${selected ? 'is-selected' : ''}" style="--pin-color:${markerColor}"><svg viewBox="0 0 32 42" aria-hidden="true"><path d="M16 1.5C7.9 1.5 1.5 7.9 1.5 16c0 10.1 14.5 24.5 14.5 24.5S30.5 26.1 30.5 16C30.5 7.9 24.1 1.5 16 1.5Z" fill="var(--pin-color)" stroke="#fffdf9" stroke-width="2.5"/><circle cx="16" cy="16" r="5.2" fill="#fffdf9"/></svg></span>`,
+        html: `<span style="display:block;width:${selected ? 38 : 30}px;height:${selected ? 49 : 40}px;filter:drop-shadow(0 2px 3px rgba(24,35,53,.38))"><svg viewBox="0 0 32 42" width="100%" height="100%" aria-hidden="true"><path d="M16 1.5C7.9 1.5 1.5 7.9 1.5 16c0 10.1 14.5 24.5 14.5 24.5S30.5 26.1 30.5 16C30.5 7.9 24.1 1.5 16 1.5Z" fill="${markerColor}" stroke="#fffdf9" stroke-width="2.5"/><circle cx="16" cy="16" r="5.2" fill="#fffdf9"/></svg></span>`,
         iconSize: selected ? [38, 49] : [30, 40],
         iconAnchor: selected ? [19, 47] : [15, 38],
         popupAnchor: [0, -38],
