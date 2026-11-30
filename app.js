@@ -62,7 +62,7 @@ function getFilteredProjects() {
 function selectProject(id, centerMap = true) {
   state.selectedId = id;
   const project = state.projects.find((item) => item.id === id);
-  if (project && centerMap && Number.isFinite(project.latitude) && Number.isFinite(project.longitude)) map.flyTo([project.latitude, project.longitude], Math.max(map.getZoom(), 13), { duration: .55 });
+  if (project && centerMap && Number.isFinite(project.latitude) && Number.isFinite(project.longitude)) map.flyTo([project.latitude, project.longitude], 15, { duration: .7 });
   render();
   requestAnimationFrame(() => document.querySelector(`[data-project-id="${id}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
 }
@@ -203,6 +203,10 @@ async function loadProjects() {
     renderLegend();
     bindEvents();
     render();
+    const initialProject = state.projects.find((project) => project.id === state.selectedId);
+    if (initialProject && Number.isFinite(initialProject.latitude) && Number.isFinite(initialProject.longitude)) {
+      map.setView([initialProject.latitude, initialProject.longitude], 15);
+    }
   } catch (error) {
     els.status.textContent = 'تعذر تحميل قاعدة بيانات المشاريع.';
     els.selected.innerHTML = '<p class="selection-placeholder">شغّل الموقع من خادم محلي وفق تعليمات README.</p>';
