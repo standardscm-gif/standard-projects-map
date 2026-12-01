@@ -100,7 +100,7 @@ button { cursor: pointer; }
 .category-dot { width: 8px; height: 8px; border-radius: 100%; }
 .category-legend .count { direction: ltr; color: var(--muted); font-family: 'DM Mono', monospace; font-size: 10px; }
 
-.map-panel { position: relative; align-self: stretch; min-height: max(680px, calc(100vh - 145px)); background: #e8e5dc; }
+.map-panel { position: relative; align-self: start; width: 100%; aspect-ratio: 1 / 1; height: auto; min-height: 0; background: #e8e5dc; }
 #map { position: absolute; inset: 0; display: block; width: 100%; height: 100%; min-height: 0; }
 .map-note { position: absolute; z-index: 500; bottom: 12px; right: 12px; max-width: 250px; margin: 0; padding: 7px 9px; color: var(--ink); background: rgba(255, 253, 249, .92); font-size: 9px; line-height: 1.8; }
 .leaflet-container { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; }
@@ -152,7 +152,7 @@ button { cursor: pointer; }
   .workspace { display: flex; flex-direction: column; }
   .control-panel, .projects-panel { border: 0; padding: 20px; }
   .control-panel { border-bottom: 1px solid var(--rule); }
-  .map-panel { height: 520px; min-height: 520px; }
+  .map-panel { width: 100%; height: auto; min-height: 0; aspect-ratio: 1 / 1; }
   #map { height: 100%; min-height: 0; }
   .projects-panel { border-top: 1px solid var(--rule); }
   .project-list { display: block; max-height: 420px; }
