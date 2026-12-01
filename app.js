@@ -109,11 +109,21 @@ function showProjectOnMap(id) {
   state.selectedId = project.id;
   render();
 
+  const target = L.latLng(project.latitude, project.longitude);
+  const marker = projectMarkers.get(project.id);
+
   const focusLocation = () => {
-    map.invalidateSize({ pan: false });
     map.stop();
-    map.setView([project.latitude, project.longitude], 16, { animate: false });
-    const marker = projectMarkers.get(project.id);
+    map.invalidateSize({ pan: false });
+
+    // Fit a small area around the exact project coordinates so the pin
+    // remains comfortably inside the visible map frame.
+    const bounds = L.latLngBounds(
+      [project.latitude - 0.0025, project.longitude - 0.0025],
+      [project.latitude + 0.0025, project.longitude + 0.0025]
+    );
+    map.fitBounds(bounds, { padding: [90, 90], maxZoom: 16, animate: false });
+
     if (marker) {
       marker.setStyle({ radius: 17, color: '#ffffff', weight: 5, fillColor: '#e85229', fillOpacity: 1 });
       marker.bringToFront();
@@ -121,10 +131,8 @@ function showProjectOnMap(id) {
     }
   };
 
-  requestAnimationFrame(() => {
-    requestAnimationFrame(focusLocation);
-  });
-  window.setTimeout(focusLocation, 350);
+  requestAnimationFrame(() => requestAnimationFrame(focusLocation));
+  window.setTimeout(focusLocation, 500);
 }
 
 function renderMarkers(filtered) {
