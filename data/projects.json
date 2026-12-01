@@ -115,14 +115,15 @@
     "design_date": "أبريل 2024",
     "classification": "تعليمي",
     "notes": null,
-    "place": "مدينة الشروق",
+    "place": "Khairy Samra Street، مدينة الشروق، محافظة القاهرة، 4921401",
     "latitude": null,
     "longitude": null,
-    "location_precision": "غير مؤكد — الموقع المرشح مستنتج من اسم المشروع ولا يحدد موقع التنفيذ",
+    "location_precision": "عنوان الشارع والرمز البريدي مقدمان مباشرة من المستخدم؛ الإحداثيات الدقيقة لم تُحدد بعد",
     "location_status": "needs_verification",
     "images": [],
     "portfolio_url": "",
-    "project_status": "مكتمل"
+    "project_status": "مكتمل",
+    "location_source_url": "https://maps.app.goo.gl/HUNwnDcmFyH3EmEF9"
   },
   {
     "id": 13,
