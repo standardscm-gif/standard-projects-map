@@ -109,14 +109,22 @@ function showProjectOnMap(id) {
   state.selectedId = project.id;
   render();
 
-  const marker = projectMarkers.get(project.id);
-  map.stop();
-  map.invalidateSize({ pan: false });
-  map.setView([project.latitude, project.longitude], 16, { animate: false });
-  if (marker) {
-    marker.openPopup();
-    marker.bringToFront();
-  }
+  const focusLocation = () => {
+    map.invalidateSize({ pan: false });
+    map.stop();
+    map.setView([project.latitude, project.longitude], 16, { animate: false });
+    const marker = projectMarkers.get(project.id);
+    if (marker) {
+      marker.setStyle({ radius: 17, color: '#ffffff', weight: 5, fillColor: '#e85229', fillOpacity: 1 });
+      marker.bringToFront();
+      marker.openPopup();
+    }
+  };
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(focusLocation);
+  });
+  window.setTimeout(focusLocation, 350);
 }
 
 function renderMarkers(filtered) {
